@@ -1,0 +1,24 @@
+{
+  "name": "pi-truncated-write-guard",
+  "version": "0.1.0",
+  "description": "Refuses a write or edit in Pi whose text holds the note that read appends when it cuts a file.",
+  "keywords": [
+    "pi-package",
+    "pi"
+  ],
+  "license": "Apache-2.0",
+  "author": "Abel Lucas",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uael/pi-truncated-write-guard.git"
+  },
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
